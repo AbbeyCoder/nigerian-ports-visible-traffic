@@ -1,0 +1,4 @@
+term,estimate,ci95_low,ci95_high,p_value
+Lagos trend before Apr 2023 (pp/year),-0.768,-1.529,-0.006,0.04822179280486844
+Level change from Apr 2023 (pp),-0.475,-2.821,1.871,0.6875636133696678
+Extra slope after Apr 2023 (pp/year),-1.113,-2.344,0.119,0.07593293123203412

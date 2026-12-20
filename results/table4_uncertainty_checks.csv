@@ -1,0 +1,8 @@
+check,months,trend_pp_per_year,hac_se,ci95_low,ci95_high,p_value
+"Lagos share, all 29 ports/terminals (main)",84,-1.234,0.172,-1.577,-0.892,5.364759227112607e-10
+"Lagos+Lekki share, all ports/terminals",84,-0.46,0.16,-0.779,-0.141,0.005320487945004083
+"Lagos share, named ports only (offshore terminals excluded)",84,-0.901,0.224,-1.347,-0.455,0.00014002810822087182
+"Lagos share, Offshore Oil Terminal 4 excluded only",84,-0.798,0.138,-1.073,-0.524,1.7180711754398925e-07
+"Lagos share, COVID years 2020-2021 excluded",60,-1.247,0.166,-1.581,-0.913,1.3977358155311288e-09
+"Lagos share, no seasonal adjustment",84,-1.199,0.186,-1.57,-0.829,7.435846053331858e-09
+"Tanker share, all ports/terminals",84,-1.331,0.344,-2.016,-0.646,0.00023521823221975667
